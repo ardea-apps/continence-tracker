@@ -1,4 +1,4 @@
-# Continence Tracker v1.3.6
+# Continence Tracker v1.3.7
 
 A standalone, mobile-friendly HTML application for tracking urinary leakage using individual dry and wet pad weights. No account, server, database, external library or network API is required.
 
@@ -34,9 +34,11 @@ Open `index.html` in a modern browser for local testing. Browser storage for loc
 
 Works with modern desktop and mobile browsers. On iPhone, Safari's Share → Add to Home Screen can provide convenient access with the included Apple touch icon; verify storage and restore a backup if the home-screen app starts with empty data.
 
-## Release v1.3.6 changes
+## Release v1.3.7 changes
 
-The three primary summary cards now show only total leakage averages. Day and Night contributions have moved to a separate **Day / Night breakdown** section, collapsed by default. The underlying 24-hour-equivalent calculations, morning-to-morning cycle rules, History, measurement workflow, notes, storage format, JSON backup/restore, CSV export, and icon assets are unchanged.
+The main average cards now show “cycles” on its own line below the 7/14/28 count, and their average values are formatted to one decimal place. Calculation precision and all stored values remain unchanged.
+
+As introduced in v1.3.6, the three primary summary cards show only total leakage averages. Day and Night contributions have moved to a separate **Day / Night breakdown** section, collapsed by default. The underlying 24-hour-equivalent calculations, morning-to-morning cycle rules, History, measurement workflow, notes, storage format, JSON backup/restore, CSV export, and icon assets are unchanged.
 
 ## Backup filenames
 
@@ -56,4 +58,4 @@ See [HOW_TO_USE.md](HOW_TO_USE.md) for the daily workflow.
 
 ## Release files
 
-`continence-tracker-v1.3.6.html` and `index.html` are identical. Use the versioned file for archiving and `index.html` for deployment.
+`continence-tracker-v1.3.7.html` and `index.html` are identical. Use the versioned file for archiving and `index.html` for deployment.
