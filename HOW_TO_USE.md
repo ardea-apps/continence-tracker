@@ -1,4 +1,4 @@
-# Continence Tracker v1.3.5 — How to use
+# Continence Tracker v1.3.6 — How to use
 
 ## 1. Start a new pad (when none is active)
 
@@ -31,7 +31,7 @@ Example: A pad weighs 18 g dry and 26 g wet. Complete it to record 8 g net. Then
 
 ## 3. Read your results
 
-The 7-, 14-, and 28-cycle cards show **grams per 24 hours**, based on your most recent complete morning-to-morning measurement cycles. A cycle starts when you remove a Night pad and ends at the next Night pad removal on the following date. It includes the intervening daytime pad(s) plus the Night pad removed at the end. The app adds the measured leakage across the included cycles, divides by their **combined actual elapsed time**, then multiplies by 24. So a 26-hour cycle and a 22-hour cycle can be fairly combined without requiring fixed pad-change times. This is an average pad-captured leakage rate, not an exact calendar-day loss. The sun and moon values show how much the Day and Night measurements contribute to the same 24-hour equivalent; they are not individual Day/Night leakage rates. If an included pad is unclassified, the Other amount accounts for it.
+The 7-, 14-, and 28-cycle cards show **grams per 24 hours**, based on your most recent complete morning-to-morning measurement cycles. A cycle starts when you remove a Night pad and ends at the next Night pad removal on the following date. It includes the intervening daytime pad(s) plus the Night pad removed at the end. The app adds the measured leakage across the included cycles, divides by their **combined actual elapsed time**, then multiplies by 24. So a 26-hour cycle and a 22-hour cycle can be fairly combined without requiring fixed pad-change times. This is an average pad-captured leakage rate, not an exact calendar-day loss. Expand **Day / Night breakdown** below the main cards to see the sun and moon values. They show how much Day and Night measurements contribute to the same 24-hour equivalent; they are not individual standardized Day/Night leakage rates because actual wearing periods vary. If an included pad is unclassified, the Other amount accounts for it. The breakdown is collapsed by default.
 
 Cycles are only included if the app can verify their timing: successive Night pad removals on consecutive dates, a plausible interval, all start and removal timestamps present, and no unexplained pad-free gap longer than 90 minutes. Normal 15-minute bathing intervals are allowed, but leakage without a pad cannot be captured. A cycle is added as soon as the ending Night pad is completed, even if it is still morning. The summary indicates how many usable cycles were found; older untimed historical measurements remain visible but cannot contribute to these averages.
 
